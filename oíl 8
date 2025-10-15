@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, LA 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr_576.m3u8
+#EXTINF:-1, EVENTO 2
+https://bdrgqp.6670391863.store:8443/hls/959ezxkp75px6w.m3u8?s=XsB2O3OpOr4eruzsw9QJnQ&e=1760496420
+#EXTINF:-1, EVENTO 3
+https://d9.merichunidya.com:1686/hls/do88.m3u8?md5=WBFFrf1ghCokirxWdZFXjw&expires=1760482260
+#EXTINF:-1, EVENTO 4
+https://tyg2mnl9.fubohd.com/espn1_nl/mono.m3u8?token=ed17cd8ef397b57ccd529bf84a8e0c2e64e1f20e-5a-1760492445-1760474445
+#EXTINF:-1, EVENTO 5
+https://live.saohgdasregions.fun:9092/MjAxLjIyMC4xMzcuMjI2/118_.m3u8?token=c6fvXLNpk87YDf1CXozH1A&expires=1760489994
+#EXTINF:-1, EVENTO 6
+https://d3.merichunidya.com:1686/hls/wsmkmlfeed72.m3u8?md5=gmcDPQik8YxwvLznx_XXiQ&expires=1760412577
+#EXTINF:-1, EVENTO 7
+https://d4.merichunidya.com:1686/hls/capodeportes2.m3u8?md5=0pxVF7MTQ4ei8Nt_-41nbg&expires=1760494863
+#EXTINF:-1, EVENTO 8
+https://bdrgqp.6670391863.store:8443/hls/robqzyh3cy.m3u8?s=px20ZBqPcgOnBv_AZvjr4A&e=1760514888
+#EXTINF:-1, EVENTO 9
+https://98ca2.crackstreamslivehd.com/dsports/tracks-v1a1/mono.m3u8?ip=201.220.137.226&token=ac86e2f2d83bdd22f3c140ae59f9b367ad4cd904-9e-1760538547-1760484547
+#EXTINF:-1, EVENTO 10
+https://broadcasthub.click/hls/gOuGiElF89eD/index.m3u8?st=r66TNWlpFFHGtYra1CWJqg&e=1759443500
+#EXTINF:-1, LA 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr_576.m3u8
+#EXTINF:-1, EVENTO 11
+https://d6.merichunidya.com:1686/hls/wsmkmlfeed156.m3u8?md5=QlftorJgT51w0ceV9snSDg&expires=1760501183
+#EXTINF:-1, EVENTO 12
+https://agvyby.fubohd.com/espnmx/mono.m3u8?token=27bdea852f107133dde7d99d137d589a5118e504-42-1759532373-1759514373
+#EXTINF:-1, EVENTO 13
+https://a2vlca.fubohd.com/foxsportsmx/mono.m3u8?token=673e8ad756dbe25b1c7d518b574d56d8d04c761c-d7-1759532451-1759514451
